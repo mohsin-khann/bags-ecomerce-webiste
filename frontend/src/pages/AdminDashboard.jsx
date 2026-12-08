@@ -64,7 +64,11 @@ export default function AdminDashboard() {
  primaryColor: "", secondaryColor: "", accentColor: "", buttonStyle: "", borderRadius: "", headingFont: "", bodyFont: "", logoMain: "", logoFooter: "", favicon: ""
  });
  const [staticPages, setStaticPages] = useState({});
- const [adminProfile, setAdminProfile] = useState({ profileImage: "", fullName: "", email: "" });
+ const [adminProfile, setAdminProfile] = useState(
+ localStorage.getItem("msac_token")?.startsWith("MOCK_")
+ ? mockSettings.adminProfile
+ : { profileImage: "", fullName: "", email: "" }
+ );
  const [mediaLibrary, setMediaLibrary] = useState([]);
  const [subscribers, setSubscribers] = useState([]);
 
@@ -400,7 +404,7 @@ export default function AdminDashboard() {
  {(!sidebarCollapsed || mobileSidebarOpen) && (
  <div className="px-5 py-4 border-b border-stone-200 flex items-center gap-3 bg-stone-50/50 flex-shrink-0">
  <img
- src={adminProfile.profileImage || "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=facearea&facepad=2&w=150&h=150&q=80"}
+ src={adminProfile.profileImage || "/mohsin-hero.png"}
  alt=""
  className="w-10 h-10 rounded-full object-cover border border-stone-250 shadow-sm flex-shrink-0"
  />
@@ -597,7 +601,7 @@ export default function AdminDashboard() {
  className="flex items-center gap-2 p-1 border border-stone-200 hover:bg-stone-150 rounded-xl transition-all"
  >
  <img
- src={adminProfile.profileImage || "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=facearea&facepad=2&w=150&h=150&q=80"}
+ src={adminProfile.profileImage || "/mohsin-hero.png"}
  alt=""
  className="w-7 h-7 rounded-lg object-cover"
  />

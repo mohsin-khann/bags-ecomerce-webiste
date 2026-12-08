@@ -30,6 +30,7 @@ import {
 
 import { productService } from "../services/productService";
 import { adminService } from "../services/adminService";
+import { mockProducts, mockCategories, mockBanners, mockTestimonials, mockSubscribers, mockSettings } from "../data/mockData";
 
 import { useAuth } from "../context/AuthContext";
 import { useToast } from "../context/ToastContext";
@@ -100,7 +101,25 @@ export default function AdminDashboard() {
  };
 
  useEffect(() => {
+ const isMockSession = localStorage.getItem("msac_token")?.startsWith("MOCK_");
+
  const fetchData = async () => {
+ if (isMockSession) {
+ setProducts(mockProducts);
+ setCategories(mockCategories);
+ setBanners(mockBanners);
+ setTestimonials(mockTestimonials);
+ setContactInfo(mockSettings.contact);
+ setWebSettings(mockSettings.website);
+ setAppearance(mockSettings.appearance);
+ setStaticPages(mockSettings.staticPages);
+ setAdminProfile(mockSettings.adminProfile);
+ setMediaLibrary(mockSettings.mediaLibrary);
+ setSubscribers(mockSubscribers);
+ triggerToast(`Concierge access granted. Welcome, ${user?.fullName?.split(" ")[0] || "Admin"}.`, "success");
+ return;
+ }
+
  try {
  const [
  productsData,

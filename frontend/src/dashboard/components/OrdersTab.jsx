@@ -6,6 +6,7 @@ import {
  Plus, Send,
 } from "lucide-react";
 import { orderService } from "../../services/orderService";
+import { mockOrders } from "../../data/mockData";
 
 const ALL_STATUSES = [
  "Pending", "Confirmed", "Processing", "Packed",
@@ -52,6 +53,15 @@ export default function OrdersTab({ triggerToast }) {
 
  const fetchOrders = async () => {
  setLoading(true);
+ const isMock = localStorage.getItem("msac_token")?.startsWith("MOCK_");
+ if (isMock) {
+ let filtered = mockOrders;
+ if (statusFilter) filtered = filtered.filter((o) => o.status === statusFilter);
+ if (search) filtered = filtered.filter((o) => o.orderNumber.includes(search) || o.user?.fullName?.toLowerCase().includes(search.toLowerCase()));
+ setOrders(filtered);
+ setLoading(false);
+ return;
+ }
  try {
  const params = {};
  if (statusFilter) params.status = statusFilter;
@@ -66,6 +76,15 @@ export default function OrdersTab({ triggerToast }) {
  };
 
  const openOrder = async (id) => {
+ const isMock = localStorage.getItem("msac_token")?.startsWith("MOCK_");
+ if (isMock) {
+ const o = mockOrders.find((x) => x._id === id) || mockOrders[0];
+ setSelectedOrder(o);
+ setStatusForm({ status: o.status, note: "", trackingNumber: "", estimatedDelivery: "" });
+ setTrackingForm({ title: "", description: "", location: "" });
+ setTrackingTab("status");
+ return;
+ }
  try {
  const data = await orderService.getOrderById(id);
  const o = data.order || data;

@@ -5,6 +5,7 @@ import {
  UserX, Trash2, Eye, KeyRound, ChevronDown, Package,
 } from "lucide-react";
 import api from "../../services/api";
+import { mockUsers } from "../../data/mockData";
 
 function StatusDot({ isActive }) {
  return (
@@ -38,6 +39,15 @@ export default function UsersTab({ triggerToast }) {
 
  const fetchUsers = async () => {
  setLoading(true);
+ const isMock = localStorage.getItem("msac_token")?.startsWith("MOCK_");
+ if (isMock) {
+ let filtered = mockUsers;
+ if (roleFilter) filtered = filtered.filter((u) => u.role === roleFilter);
+ if (search) filtered = filtered.filter((u) => u.fullName.toLowerCase().includes(search.toLowerCase()) || u.email.toLowerCase().includes(search.toLowerCase()));
+ setUsers(filtered);
+ setLoading(false);
+ return;
+ }
  try {
  const params = { limit: 100 };
  if (roleFilter) params.role = roleFilter;
@@ -55,6 +65,8 @@ export default function UsersTab({ triggerToast }) {
  setSelectedUser(user);
  setDetailTab("info");
  setUserOrders([]);
+ const isMock = localStorage.getItem("msac_token")?.startsWith("MOCK_");
+ if (isMock) return;
  try {
  const { data } = await api.get(`/admin/users/${user._id}`);
  setSelectedUser(data.user || user);

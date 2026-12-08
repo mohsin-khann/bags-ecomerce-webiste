@@ -31,7 +31,7 @@ export const mockOrders = [
 ];
 
 export const mockUsers = [
-  { _id: "u1", fullName: "Mohsin Khan", email: "mohsin@gmail.com", role: "admin", isActive: true, createdAt: "2024-01-01T00:00:00Z", totalOrders: 0, totalSpent: 0, profileImage: "" },
+  { _id: "u1", fullName: "Mohsin Khan", email: "mohsin@gmail.com", role: "admin", isActive: true, createdAt: "2024-01-01T00:00:00Z", totalOrders: 0, totalSpent: 0, profileImage: "/mohsin-hero.png" },
   { _id: "u2", fullName: "Ayesha Raza", email: "ayesha.raza@gmail.com", role: "customer", isActive: true, createdAt: "2024-11-15T10:00:00Z", totalOrders: 3, totalSpent: 788 },
   { _id: "u3", fullName: "Tariq Hussain", email: "tariq.h@outlook.com", role: "customer", isActive: true, createdAt: "2024-11-20T14:00:00Z", totalOrders: 2, totalSpent: 729 },
   { _id: "u4", fullName: "Sana Malik", email: "sana.m@yahoo.com", role: "customer", isActive: true, createdAt: "2024-11-25T09:00:00Z", totalOrders: 1, totalSpent: 388 },
@@ -63,6 +63,6 @@ export const mockSettings = {
   website: { storeName: "Khan Bags", storeTagline: "Luxury Crafted for You", contactEmail: "mohsin.codes1@gmail.com", contactPhone: "+92 311 8892269", storeAddress: "Hayatabad, Peshawar" },
   appearance: { primaryColor: "#d97706", secondaryColor: "#1c1917", accentColor: "#fbbf24", buttonStyle: "rounded", borderRadius: "xl", headingFont: "serif", bodyFont: "sans", logoMain: "", logoFooter: "", favicon: "" },
   staticPages: { about: { content: "Khan Bags — premium leather goods crafted in Pakistan.", seoTitle: "About Khan Bags", metaDescription: "Learn about Khan Bags luxury leather brand." }, privacy: { content: "Your privacy is important to us.", seoTitle: "Privacy Policy", metaDescription: "Khan Bags privacy policy." } },
-  adminProfile: { profileImage: "", fullName: "Mohsin Khan", email: "mohsin@gmail.com" },
+  adminProfile: { profileImage: "/mohsin-hero.png", fullName: "Mohsin Khan", email: "mohsin@gmail.com" },
   mediaLibrary: [],
 };

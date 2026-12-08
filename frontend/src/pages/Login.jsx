@@ -56,7 +56,7 @@ export default function Login() {
  fullName: "Mohsin Khan",
  email: DEMO_EMAIL,
  role: "admin",
- profileImage: "",
+ profileImage: "/mohsin-hero.png",
  };
  localStorage.setItem("msac_token", "MOCK_ADMIN_TOKEN_2024");
  localStorage.setItem("msac_user", JSON.stringify(mockUser));

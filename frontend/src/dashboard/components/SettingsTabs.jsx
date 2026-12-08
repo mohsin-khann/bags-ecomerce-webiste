@@ -73,6 +73,14 @@ export default function SettingsTabs({
  triggerToast("Concierge supervisor profile updated", "success");
  };
 
+ const handleProfileImageUpload = (e) => {
+ const file = e.target.files[0];
+ if (!file) return;
+ const reader = new FileReader();
+ reader.onload = (ev) => setLocalProfile({ ...localProfile, profileImage: ev.target.result });
+ reader.readAsDataURL(file);
+ };
+
  const handleChangePassword = (e) => {
  e.preventDefault();
  if (!passwords.old || !passwords.new) {
@@ -511,17 +519,29 @@ export default function SettingsTabs({
  <span className="text-[10px] font-extrabold text-stone-400 uppercase tracking-widest font-mono block">Attendant profile attributes</span>
 
  <div className="flex items-center gap-4 py-2">
+ <div className="relative group">
  <img
- src={localProfile.profileImage}
+ src={localProfile.profileImage || "https://placehold.co/64x64/e7e5e4/a8a29e?text=PFP"}
  alt=""
- className="w-16 h-16 rounded-full border border-stone-300 object-cover"
+ className="w-16 h-16 rounded-full border-2 border-stone-300 object-cover"
  />
- <div className="flex flex-col gap-1">
- <label className="text-[9px] font-bold text-stone-400 uppercase font-mono">Supervisor Portrait (URL)</label>
+ <label className="absolute inset-0 flex items-center justify-center rounded-full bg-black/50 opacity-0 group-hover:opacity-100 cursor-pointer transition-opacity">
+ <span className="text-white text-[8px] font-bold font-mono uppercase tracking-widest text-center leading-tight px-1">Change</span>
+ <input type="file" accept="image/*" className="hidden" onChange={handleProfileImageUpload} />
+ </label>
+ </div>
+ <div className="flex flex-col gap-1.5">
+ <span className="text-[9px] font-bold text-stone-400 uppercase font-mono">Supervisor Portrait</span>
+ <label className="flex items-center gap-2 cursor-pointer bg-amber-50 hover:bg-amber-100 border border-amber-300 px-3 py-1.5 rounded-lg transition-colors">
+ <span className="text-[10px] font-bold text-amber-700 font-mono uppercase tracking-widest">📁 Upload from Computer</span>
+ <input type="file" accept="image/*" className="hidden" onChange={handleProfileImageUpload} />
+ </label>
+ <span className="text-[9px] text-stone-400 font-mono">— or paste image URL —</span>
  <input
  type="url"
+ placeholder="https://example.com/photo.jpg"
  className="px-3 py-1.5 border border-stone-200 rounded-lg text-xs w-64 focus:outline-none"
- value={localProfile.profileImage}
+ value={localProfile.profileImage?.startsWith("data:") ? "" : (localProfile.profileImage || "")}
  onChange={(e) => setLocalProfile({ ...localProfile, profileImage: e.target.value })}
  />
  </div>

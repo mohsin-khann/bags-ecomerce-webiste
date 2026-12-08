@@ -363,11 +363,11 @@ const seed = async () => {
     // Create admin user
     const admin = await User.create({
       fullName: "Mohsin Khan",
-      email: "mohsin.codes1@gmail.com",
-      password: "Admin@123",
+      email: "mohsin@gmail.com",
+      password: "mohsin@123",
       role: "admin",
     });
-    console.log(`👤 Admin created: ${admin.email} / Admin@123`);
+    console.log(`👤 Admin created: ${admin.email} / mohsin@123`);
 
     // Create sample customer
     await User.create({
@@ -396,7 +396,7 @@ const seed = async () => {
 
     console.log("\n✅ Database seeded successfully!");
     console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
-    console.log("Admin Login:    mohsin.codes1@gmail.com / Admin@123");
+    console.log("Admin Login:    mohsin@gmail.com / mohsin@123");
     console.log("Customer Login: jane@example.com / Customer@123");
     console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
 

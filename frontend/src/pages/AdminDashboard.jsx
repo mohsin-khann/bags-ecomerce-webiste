@@ -360,14 +360,14 @@ export default function AdminDashboard() {
  {(!sidebarCollapsed || mobileSidebarOpen) ? (
  <div className="flex items-baseline gap-1.5 animate-fadeIn">
  <span className="font-sans font-black text-stone-900 text-lg tracking-wider">
- MDS ATELIER
+ KHAN BAGS
  </span>
  <span className="text-amber-500 font-mono text-[8px] font-extrabold tracking-widest uppercase">
  ADMIN
  </span>
  </div>
  ) : (
- <span className="text-amber-500 font-serif text-lg font-black mx-auto">M</span>
+ <span className="text-amber-500 font-serif text-lg font-black mx-auto">K</span>
  )}
  <button
  onClick={() => setSidebarCollapsed(!sidebarCollapsed)}

@@ -175,7 +175,7 @@ export default function Footer() {
  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-3 text-center text-[10px] text-stone-600 font-mono tracking-widest">
  Designed &amp; Developed by{" "}
  <a
- href="http://localhost:5173"
+ href="https://mohsin-khan-portofolio.vercel.app/"
  target="_blank"
  rel="noopener noreferrer"
  className="text-amber-500 font-bold hover:text-amber-400 transition-colors"

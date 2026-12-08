@@ -185,10 +185,22 @@ export default function Login() {
  </p>
  </div>
 
- <div className="mt-8 pt-4 border-t border-stone-150 text-center">
- <p className="text-[10px] text-stone-400 font-medium">
- Default admin: <code className="text-amber-655 font-bold font-mono">mohsin.codes1@gmail.com</code> / <code className="text-amber-655 font-bold font-mono">Admin@123</code>
+ <div className="mt-6 pt-5 border-t border-stone-150">
+ <p className="text-[10px] text-stone-400 font-bold uppercase tracking-widest font-mono text-center mb-3">
+ 🔑 Quick Test Login
  </p>
+ <button
+ type="button"
+ onClick={() => { setEmail("mohsin@gmail.com"); setPassword("mohsin@123"); setEmailError(""); setPasswordError(""); }}
+ className="w-full flex flex-col items-center gap-1 bg-amber-50 hover:bg-amber-100 border-2 border-amber-300 hover:border-amber-500 px-4 py-3 rounded-xl transition-all group"
+ >
+ <span className="text-[10px] text-stone-400 font-mono uppercase tracking-widest">Click to auto-fill credentials</span>
+ <div className="flex items-center gap-3 mt-1">
+ <span className="text-xs font-bold font-mono text-stone-800">mohsin@gmail.com</span>
+ <span className="text-stone-300 font-bold">|</span>
+ <span className="text-xs font-bold font-mono text-stone-800">mohsin@123</span>
+ </div>
+ </button>
  </div>
  </div>
  </div>

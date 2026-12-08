@@ -16,7 +16,7 @@ export default function About() {
  ESTABLISHED IN PARIS, 1996
  </span>
  <h1 className="font-sans font-black text-3.5xl sm:text-5xl text-white tracking-tight leading-none">
- Maison de Sac Luxury Heritage
+ Khan Bags Luxury Heritage
  </h1>
  <p className="text-xs sm:text-sm text-stone-300 leading-relaxed font-serif pt-2 pr-4">
  What began as a single workshop block in the historic Marais district has grown into an international boutique for individuals who value functional luggage design, structural leather alignment, and zero-compromise sustainability.

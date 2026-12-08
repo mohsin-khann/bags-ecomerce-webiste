@@ -241,7 +241,7 @@ export default function ProductDetails() {
  {product.color && (
  <div className="mb-4">
  <span className="text-[10px] font-extrabold tracking-widest text-stone-400 uppercase block mb-2">
- Maison Colorway: <span className="text-stone-900 font-bold text-xs">{selectedColor}</span>
+ Khan Bags Colorway: <span className="text-stone-900 font-bold text-xs">{selectedColor}</span>
  </span>
  <div className="flex gap-2">
  {[product.color, "Tan", "Black", "Burgundy"].map((clr) => (
@@ -383,7 +383,7 @@ export default function ProductDetails() {
  >
  <h3 className="font-sans font-bold text-stone-900 text-base">Handcrafted Leather Artistry</h3>
  <p className="text-xs sm:text-sm text-stone-600 leading-relaxed font-serif">
- Maison de Sac items represent decades of dedication to sustainable style. Every cut is measured specifically to highlight the leather's unique hide wrinkles and grains. High stress joints are triple lock-stitched using custom heavy-duty nylon threads.
+ Khan Bags items represent decades of dedication to sustainable style. Every cut is measured specifically to highlight the leather's unique hide wrinkles and grains. High stress joints are triple lock-stitched using custom heavy-duty nylon threads.
  </p>
  <p className="text-xs sm:text-sm text-stone-600 leading-relaxed font-serif">
  Inside, you will find fully-sewn protective pockets and custom velvet bindings designed to shelter devices from scratches, coupled with convenient organizational slots for keys, wallets, pens, and travel notes.
@@ -445,7 +445,7 @@ export default function ProductDetails() {
  <div>
  <h4 className="font-sans font-bold text-sm text-stone-900 mb-1">Authentic Buyer Reviews Only</h4>
  <p className="text-xs text-stone-500 leading-relaxed max-w-md">
- Every single review displayed below represents an audited transaction. Customers who successfully checkout on Maison de Sac are invited to rate stitch alignment, leather weight, and carrier speed.
+ Every single review displayed below represents an audited transaction. Customers who successfully checkout on Khan Bags are invited to rate stitch alignment, leather weight, and carrier speed.
  </p>
  </div>
  </div>

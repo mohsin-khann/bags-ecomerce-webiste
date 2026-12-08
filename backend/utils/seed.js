@@ -21,7 +21,7 @@ const categories = [
 ];
 
 const brands = [
-  { name: "Maison Sac", slug: "maison-sac", isActive: true },
+  { name: "Khan Bags", slug: "khan-bags", isActive: true },
   { name: "LuxeCarry", slug: "luxecarry", isActive: true },
   { name: "UrbanEdge", slug: "urbanedge", isActive: true },
   { name: "ClassicHold", slug: "classichold", isActive: true },
@@ -31,7 +31,7 @@ const products = [
   {
     name: "Parisian Tote Luxe",
     category: "Tote Bags",
-    brand: "Maison Sac",
+    brand: "Khan Bags",
     price: 4999,
     discount: 10,
     stock: 25,
@@ -89,7 +89,7 @@ const products = [
   {
     name: "Soirée Clutch",
     category: "Clutch Bags",
-    brand: "Maison Sac",
+    brand: "Khan Bags",
     price: 1799,
     discount: 5,
     stock: 20,
@@ -166,7 +166,7 @@ const products = [
   {
     name: "Monaco Card Wallet",
     category: "Wallets",
-    brand: "Maison Sac",
+    brand: "Khan Bags",
     price: 899,
     discount: 0,
     stock: 60,
@@ -242,7 +242,7 @@ const products = [
   {
     name: "Santorini Crossbody Mini",
     category: "Crossbody Bags",
-    brand: "Maison Sac",
+    brand: "Khan Bags",
     price: 1899,
     discount: 20,
     stock: 35,
@@ -309,7 +309,7 @@ const testimonials = [
   {
     name: "Ananya Kapoor",
     role: "Interior Designer",
-    comment: "I've bought three bags from Maison Sac now and each one is more beautiful than the last. The leather quality is exceptional.",
+    comment: "I've bought three bags from Khan Bags now and each one is more beautiful than the last. The leather quality is exceptional.",
     photo: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200",
     rating: 5,
     isActive: true,
@@ -336,7 +336,7 @@ const testimonials = [
   {
     name: "Meera Iyer",
     role: "Creative Director",
-    comment: "MAISON SAC is the only luxury brand that truly understands modern women. The Parisian Tote is my everyday companion.",
+    comment: "KHAN BAGS is the only luxury brand that truly understands modern women. The Parisian Tote is my everyday companion.",
     photo: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200",
     rating: 5,
     isActive: true,
@@ -362,8 +362,8 @@ const seed = async () => {
 
     // Create admin user
     const admin = await User.create({
-      fullName: "Admin User",
-      email: "admin@maisonsac.com",
+      fullName: "Mohsin Khan",
+      email: "mohsin.codes1@gmail.com",
       password: "Admin@123",
       role: "admin",
     });
@@ -396,7 +396,7 @@ const seed = async () => {
 
     console.log("\n✅ Database seeded successfully!");
     console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
-    console.log("Admin Login:    admin@maisonsac.com / Admin@123");
+    console.log("Admin Login:    mohsin.codes1@gmail.com / Admin@123");
     console.log("Customer Login: jane@example.com / Customer@123");
     console.log("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
 

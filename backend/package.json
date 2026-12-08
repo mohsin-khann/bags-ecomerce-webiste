@@ -1,7 +1,7 @@
 {
   "name": "bags-ecommerce-backend",
   "version": "1.0.0",
-  "description": "MAISON SAC — Luxury Bags E-Commerce Backend API",
+  "description": "KHAN BAGS — Luxury Bags E-Commerce Backend API",
   "main": "server.js",
   "type": "module",
   "scripts": {

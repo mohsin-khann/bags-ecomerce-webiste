@@ -230,7 +230,7 @@ export default function Cart() {
  <form onSubmit={handleApplyCoupon} className="flex gap-2 p-1.5 bg-stone-50 border border-stone-200 rounded-xl focus-within:ring-1 focus-within:ring-amber-500">
  <input
  type="text"
- placeholder="Enter code (e.g., MAISONSAC15)"
+ placeholder="Enter code (e.g., KHANBAGS15)"
  value={couponCode}
  onChange={(e) => setCouponCode(e.target.value)}
  className="w-full bg-transparent text-xs text-stone-800 placeholder-stone-400 border-none outline-none font-sans px-2"

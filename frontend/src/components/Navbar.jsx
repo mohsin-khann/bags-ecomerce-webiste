@@ -83,9 +83,9 @@ export default function Navbar() {
  </button>
  <Link to="/" className="flex items-baseline gap-1 group">
  <span className="font-sans font-extrabold text-lg sm:text-2xl tracking-tight text-stone-950 group-hover:text-amber-600 transition-colors">
- MAISON
+ KHAN
  </span>
- <span className="text-amber-500 font-mono text-xs font-semibold tracking-widest uppercase">SAC</span>
+ <span className="text-amber-500 font-mono text-xs font-semibold tracking-widest uppercase">BAGS</span>
  </Link>
  </div>
 
@@ -303,8 +303,8 @@ export default function Navbar() {
  <div>
  <div className="flex items-center justify-between pb-6 border-b border-stone-100">
  <div className="flex items-baseline gap-1">
- <span className="font-sans font-extrabold text-xl tracking-tight text-stone-950">MAISON</span>
- <span className="text-amber-500 font-mono text-xxs font-bold tracking-widest uppercase">SAC</span>
+ <span className="font-sans font-extrabold text-xl tracking-tight text-stone-950">KHAN</span>
+ <span className="text-amber-500 font-mono text-xxs font-bold tracking-widest uppercase">BAGS</span>
  </div>
  <button
  onClick={() => setMobileMenuOpen(false)}
@@ -404,7 +404,7 @@ export default function Navbar() {
  <span className="bg-stone-250 text-stone-850 text-xxs font-bold px-2 py-0.5 rounded-full font-mono">{wishlistCount}</span>
  </Link>
  <p className="text-xxs text-stone-450 font-medium leading-relaxed">
- © {new Date().getFullYear()} Maison de Sac Luxury Products. All rights reserved.
+ © {new Date().getFullYear()} Khan Bags. All rights reserved.
  </p>
  </div>
  </motion.div>

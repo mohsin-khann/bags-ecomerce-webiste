@@ -47,7 +47,7 @@ export default function Newsletter() {
  <div className="relative flex-1">
  <input
  type="email"
- placeholder="name@luxury-commute.com"
+ placeholder="mohsin.codes1@gmail.com"
  value={email}
  onChange={(e) => {
  setEmail(e.target.value);

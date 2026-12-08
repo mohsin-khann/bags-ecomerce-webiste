@@ -47,7 +47,7 @@ export default function ProductsTab({
  sku: `MSC-${nextId}-${Math.floor(Math.random() * 900 + 100)}`,
  description: "",
  category: categories[0]?.name || "Backpacks",
- brand: "Maison Sac",
+ brand: "Khan Bags",
  material: "Full-Grain Leather",
  color: "Black",
  price: 250,
@@ -79,7 +79,7 @@ export default function ProductsTab({
  sku: p.sku || `MSC-${p.id}`,
  description: p.description || "",
  category: p.category,
- brand: p.brand || "Maison Sac",
+ brand: p.brand || "Khan Bags",
  material: p.material || "Leather",
  color: p.color || "Black",
  price: p.price,
@@ -377,7 +377,7 @@ export default function ProductsTab({
  <td className="py-3.5 px-4">
  <div className="flex flex-col">
  <span className="font-medium text-stone-800">{p.category}</span>
- <span className="text-[10px] text-stone-400 font-mono">{p.brand || "Maison Sac"}</span>
+ <span className="text-[10px] text-stone-400 font-mono">{p.brand || "Khan Bags"}</span>
  </div>
  </td>
 
@@ -566,7 +566,7 @@ export default function ProductsTab({
  type="text"
  className="w-full px-3 py-2 border border-stone-200 rounded-xl text-xs focus:outline-none focus:border-amber-500"
  value={formData.brand}
- placeholder="Maison Sac"
+ placeholder="Khan Bags"
  onChange={(e) => setFormData((prev) => ({ ...prev, brand: e.target.value }))}
  />
  </div>

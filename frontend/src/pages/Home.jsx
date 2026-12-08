@@ -132,7 +132,7 @@ export default function Home() {
  src={banners[slideIdx].image}
  alt=""
  referrerPolicy="no-referrer"
- onError={(e) => { e.target.onerror = null; e.target.src = "https://placehold.co/1600x900/1c1917/78716c?text=MAISON+SAC"; }}
+ onError={(e) => { e.target.onerror = null; e.target.src = "https://placehold.co/1600x900/1c1917/78716c?text=KHAN+BAGS"; }}
  className="absolute inset-0 w-full h-full object-cover object-center scale-102 filter brightness-[0.7]"
  />
 
@@ -332,7 +332,7 @@ export default function Home() {
  Exclusive Flat 15% Welcome Discount
  </h2>
  <p className="text-xs sm:text-sm text-stone-400 max-w-md leading-relaxed mb-8 font-serif">
- Enter the code <span className="font-mono text-amber-400 font-bold bg-stone-900 border border-stone-800 px-2 py-1 rounded mx-1 uppercase">MAISONSAC15</span> during checkout to claim your luxury sign-up reduction of choice.
+ Enter the code <span className="font-mono text-amber-400 font-bold bg-stone-900 border border-stone-800 px-2 py-1 rounded mx-1 uppercase">KHANBAGS15</span> during checkout to claim your luxury sign-up reduction of choice.
  </p>
  <div className="flex gap-4">
  <Link

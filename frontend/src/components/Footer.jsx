@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
- Facebook, Instagram, Linkedin, Truck, ShieldCheck, RotateCcw, Sparkles,
+ Github, Linkedin, Truck, ShieldCheck, RotateCcw, Sparkles,
 } from "lucide-react";
 import { newsletterService } from "../services/newsletterService";
 import { useSettings } from "../context/SettingsContext";
@@ -62,18 +62,22 @@ export default function Footer() {
 
  <div className="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
  <div className="flex flex-col gap-4">
- <div className="flex items-baseline gap-1">
- <span className="font-sans font-extrabold text-xl tracking-tight text-white">MAISON</span>
- <span className="text-amber-500 font-mono text-xxs font-bold tracking-widest uppercase">SAC</span>
- </div>
+ <a
+ href="https://mohsin-khan-portofolio.vercel.app/"
+ target="_blank"
+ rel="noopener noreferrer"
+ className="flex items-baseline gap-1 group"
+ >
+ <span className="font-sans font-extrabold text-xl tracking-tight text-white group-hover:text-amber-400 transition-colors">KHAN</span>
+ <span className="text-amber-500 font-mono text-xxs font-bold tracking-widest uppercase group-hover:text-amber-300 transition-colors">BAGS</span>
+ </a>
  <p className="text-xs text-stone-400 leading-relaxed">
  Crafting premium luxury leather bags, timeless weekenders, compact card cases, and commuter accessories for creative professionals with unparalleled attention to structural detail.
  </p>
  <div className="flex items-center gap-3 mt-2">
  {[
- { icon: Facebook, label: "Facebook", href: "https://facebook.com" },
- { icon: Instagram, label: "Instagram", href: "https://instagram.com" },
- { icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com" },
+ { icon: Github, label: "GitHub", href: "https://github.com/mohsin-khann" },
+ { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/mohsin-afridi-75655b210" },
  ].map(({ icon: Icon, label, href }) => (
  <a
  key={label}
@@ -167,6 +171,17 @@ export default function Footer() {
  <span key={p} className="border border-stone-800 px-2 py-0.5 rounded uppercase bg-stone-900 text-stone-400">{p}</span>
  ))}
  </div>
+ </div>
+ <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-3 text-center text-[10px] text-stone-600 font-mono tracking-widest">
+ Designed &amp; Developed by{" "}
+ <a
+ href="http://localhost:5173"
+ target="_blank"
+ rel="noopener noreferrer"
+ className="text-amber-500 font-bold hover:text-amber-400 transition-colors"
+ >
+ Mohsin Khan
+ </a>
  </div>
  </div>
  </footer>

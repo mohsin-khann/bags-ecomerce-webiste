@@ -94,7 +94,7 @@ app.use(notFound);
 app.use(errorHandler);
 
 app.listen(PORT, () => {
-  console.log(`\n🚀 MAISON SAC Backend running on http://localhost:${PORT}`);
+  console.log(`\n🚀 KHAN BAGS Backend running on http://localhost:${PORT}`);
   console.log(`📦 Environment: ${process.env.NODE_ENV || "development"}`);
   console.log(`🗄️  Database: ${process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/bags_ecommerce_db"}\n`);
 });

@@ -2,7 +2,7 @@ import { createContext, useContext, useState, useEffect, useCallback } from "rea
 import api from "../services/api";
 
 const DEFAULTS = {
-  storeName: "Maison de Sac",
+  storeName: "Khan Bags",
   storeTagline: "Luxury Bags & Accessories",
   logoMain: "",
   footerText: "",

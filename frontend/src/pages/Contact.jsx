@@ -56,7 +56,7 @@ export default function Contact() {
  {/* TOP INTRO CARD */}
  <section className="bg-white rounded-3xl p-6 sm:p-10 border border-stone-150 shadow-xxs max-w-3xl mx-auto text-center flex flex-col items-center mb-12 animate-fadeIn">
  <span className="text-[10px] font-bold tracking-widest text-amber-600 uppercase font-mono block mb-2.5">
- Maison Concierge
+ Khan Bags Concierge
  </span>
  <h1 className="font-sans font-black text-2.5xl sm:text-4xl text-stone-900 tracking-tight leading-none mb-4">
  How Can We Assist You?
@@ -83,8 +83,8 @@ export default function Contact() {
  </div>
  <div>
  <h4 className="text-xxs font-bold uppercase tracking-wider text-stone-400">Hotline Calls</h4>
- <p className="text-xs font-bold font-mono text-stone-900 mt-0.5">+33 (0) 1 42 77 96 00</p>
- <span className="text-[10px] text-stone-400 font-serif">Mondays to Fridays, 9:00 AM - 6:00 PM CET</span>
+ <p className="text-xs font-bold font-mono text-stone-900 mt-0.5">+92 311 8892269</p>
+ <span className="text-[10px] text-stone-400 font-serif">Mondays to Fridays, 9:00 AM - 6:00 PM PKT</span>
  </div>
  </div>
 
@@ -94,7 +94,7 @@ export default function Contact() {
  </div>
  <div>
  <h4 className="text-xxs font-bold uppercase tracking-wider text-stone-400">Electronic Mail</h4>
- <p className="text-xs font-bold font-mono text-stone-900 mt-0.5">concierge@maisonsac-luxury.com</p>
+ <p className="text-xs font-bold font-mono text-stone-900 mt-0.5">mohsin.codes1@gmail.com</p>
  <span className="text-[10px] text-stone-400 font-serif">Averages response times: under 4 business hours</span>
  </div>
  </div>
@@ -105,7 +105,7 @@ export default function Contact() {
  </div>
  <div>
  <h4 className="text-xxs font-bold uppercase tracking-wider text-stone-400">Boutique Headquarter</h4>
- <p className="text-xs font-semibold text-stone-850 mt-0.5">8 Rue des Francs-Bourgeois, 75003 Paris, France</p>
+ <p className="text-xs font-semibold text-stone-850 mt-0.5">Peshawar, Pakistan</p>
  </div>
  </div>
 
@@ -140,7 +140,7 @@ export default function Contact() {
  </div>
 
  <div className="absolute top-6 left-1/3 w-28 h-12 bg-emerald-100/50 rounded-xl border border-emerald-200 pointer-events-none flex items-center justify-center">
- <span className="text-[8px] font-mono font-bold text-emerald-800 tracking-wider">MARAIS PARK</span>
+ <span className="text-[8px] font-mono font-bold text-emerald-800 tracking-wider">HAYATABAD</span>
  </div>
 
  <div className="relative mx-auto my-auto flex flex-col items-center gap-1">
@@ -148,13 +148,13 @@ export default function Contact() {
  <MapPin className="w-4 h-4" />
  </div>
  <span className="bg-stone-900 text-white font-mono text-[8px] font-extrabold px-2 py-0.5 rounded shadow-md tracking-wider">
- MAISON SAC Boutique
+ KHAN BAGS Store
  </span>
  </div>
 
  <div className="relative z-10 w-full flex justify-between items-center text-[10px] font-mono text-stone-400 bg-white/95 backdrop-blur-md px-3 py-2 rounded-lg border border-stone-200/50 shadow-sm leading-none">
- <span>LAT: 48.8584° N</span>
- <span>LNG: 2.2945° E</span>
+ <span>LAT: 34.0151° N</span>
+ <span>LNG: 71.5249° E</span>
  <span className="text-amber-600 font-bold uppercase tracking-wider flex items-center gap-1">
  <Compass className="w-3.5 h-3.5 animate-spin animate-duration-5000" /> Ground Pin
  </span>
@@ -178,7 +178,7 @@ export default function Contact() {
  <input
  type="text"
  required
- placeholder="E.g., Alexander Mercer"
+ placeholder="E.g., Mohsin Khan"
  value={fname}
  onChange={(e) => setFname(e.target.value)}
  className="w-full bg-stone-50 border border-stone-200 focus:border-amber-500 px-3.5 py-3 rounded-xl text-xs outline-none font-medium text-stone-855 placeholder-stone-405"
@@ -192,7 +192,7 @@ export default function Contact() {
  <input
  type="email"
  required
- placeholder="alex@mercer-consult.com"
+ placeholder="mohsin.codes1@gmail.com"
  value={email}
  onChange={(e) => setEmail(e.target.value)}
  className="w-full bg-stone-50 border border-stone-200 focus:border-amber-500 px-3.5 py-3 rounded-xl text-xs outline-none font-medium text-stone-855 placeholder-stone-405"

@@ -49,7 +49,7 @@ export default function Register() {
  try {
  await authService.register({ fullName, email, password });
  loginFromStorage(); // Sync AuthContext with the new session immediately
- showToast("Welcome to Atelier Maison de Sac! Your luxury membership is ready.", "success");
+ showToast("Welcome to Khan Bags! Your luxury membership is ready.", "success");
  setTimeout(() => navigate("/"), 500);
  } catch (err) {
  const msg = err.response?.data?.message || err.response?.data?.error || "Registration failed. Please try again.";
@@ -77,11 +77,11 @@ export default function Register() {
  <div className="w-full max-w-md bg-white border border-stone-200/80 rounded-3xl shadow-xl p-8 relative z-10 transition-colors">
  <div className="flex flex-col items-center text-center mb-6">
  <Link to="/" className="flex items-baseline gap-1 group mb-4">
- <span className="font-sans font-extrabold text-2xl tracking-tight text-stone-950 group-hover:text-amber-600 transition-colors">MAISON</span>
- <span className="text-amber-500 font-mono text-xs font-bold tracking-widest uppercase">SAC</span>
+ <span className="font-sans font-extrabold text-2xl tracking-tight text-stone-950 group-hover:text-amber-600 transition-colors">KHAN</span>
+ <span className="text-amber-500 font-mono text-xs font-bold tracking-widest uppercase">BAGS</span>
  </Link>
  <h2 className="font-serif font-black text-stone-900 text-xl tracking-wide">CREATE MEMBERSHIP</h2>
- <span className="text-[10px] font-mono font-bold tracking-widest text-[#a37e4c] uppercase mt-1">Maison Atelier Registry</span>
+ <span className="text-[10px] font-mono font-bold tracking-widest text-[#a37e4c] uppercase mt-1">Khan Bags Registry</span>
  </div>
 
  <form onSubmit={handleSubmit} className="space-y-4">

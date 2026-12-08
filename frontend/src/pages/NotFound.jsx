@@ -21,7 +21,7 @@ export default function NotFound() {
  </p>
  <div className="w-full flex flex-col gap-2.5 pt-4 border-t border-stone-100 mt-2">
  <Link to="/" className="w-full bg-stone-950 hover:bg-stone-850 text-white font-bold py-3.5 rounded-xl text-xxs uppercase tracking-widest transition-colors shadow-xs">
- Maison Storefront Land
+ Khan Bags Storefront
  </Link>
  <Link to="/shop" className="w-full border border-stone-200 hover:border-stone-400 text-stone-600 font-bold py-3.5 rounded-xl text-xxs uppercase tracking-widest transition-colors hover:bg-stone-50">
  Browse Collections Catalog

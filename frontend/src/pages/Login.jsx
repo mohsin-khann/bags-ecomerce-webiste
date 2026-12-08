@@ -96,8 +96,8 @@ export default function Login() {
  <div className="w-full max-w-md bg-white border border-stone-200/80 rounded-3xl shadow-xl p-8 relative z-10 transition-colors">
  <div className="flex flex-col items-center text-center mb-8">
  <Link to="/" className="flex items-baseline gap-1 group mb-4">
- <span className="font-sans font-extrabold text-2xl tracking-tight text-stone-950 group-hover:text-amber-600 transition-colors">MAISON</span>
- <span className="text-amber-500 font-mono text-xs font-bold tracking-widest uppercase">SAC</span>
+ <span className="font-sans font-extrabold text-2xl tracking-tight text-stone-950 group-hover:text-amber-600 transition-colors">KHAN</span>
+ <span className="text-amber-500 font-mono text-xs font-bold tracking-widest uppercase">BAGS</span>
  </Link>
  <h2 className="font-serif font-black text-stone-900 text-xl tracking-wide">WELCOME BACK</h2>
  <span className="text-[10px] font-mono font-bold tracking-widest text-[#a37e4c] uppercase mt-1">
@@ -178,7 +178,7 @@ export default function Login() {
 
  <div className="mt-6 text-center">
  <p className="text-xs text-stone-500">
- New to Maison de Sac?{" "}
+ New to Khan Bags?{" "}
  <Link to="/register" className="text-amber-600 hover:text-amber-700 font-bold underline transition-colors">
  Create Account
  </Link>
@@ -187,7 +187,7 @@ export default function Login() {
 
  <div className="mt-8 pt-4 border-t border-stone-150 text-center">
  <p className="text-[10px] text-stone-400 font-medium">
- Default admin: <code className="text-amber-655 font-bold font-mono">admin@maisonsac.com</code> / <code className="text-amber-655 font-bold font-mono">admin123</code>
+ Default admin: <code className="text-amber-655 font-bold font-mono">mohsin.codes1@gmail.com</code> / <code className="text-amber-655 font-bold font-mono">Admin@123</code>
  </p>
  </div>
  </div>

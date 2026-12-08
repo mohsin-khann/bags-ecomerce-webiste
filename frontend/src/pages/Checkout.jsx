@@ -352,7 +352,7 @@ export default function Checkout() {
  <form onSubmit={handleApplyCoupon} className="flex gap-2">
  <input
  type="text"
- placeholder="e.g. MAISONSAC15"
+ placeholder="e.g. KHANBAGS15"
  value={couponCode}
  onChange={(e) => { setCouponCode(e.target.value); setCouponError(""); setCouponApplied(null); }}
  className="flex-1 bg-stone-50 border border-stone-200 focus:border-amber-500 px-3.5 py-2.5 rounded-xl text-xs outline-none font-medium text-stone-800 placeholder-stone-400"

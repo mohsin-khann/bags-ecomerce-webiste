@@ -1,7 +1,7 @@
 {
-  "name": "maison-sac-mern",
+  "name": "khan-bags-mern",
   "version": "1.0.0",
-  "description": "MAISON SAC — Luxury Bags MERN Stack E-Commerce Application",
+  "description": "KHAN BAGS — Luxury Bags MERN Stack E-Commerce Application",
   "private": true,
   "scripts": {
     "dev": "concurrently --kill-others-on-fail --prefix-colors \"bgBlue.bold,bgGreen.bold\" --prefix \"[{name}]\" --names \"BACKEND,FRONTEND\" \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",

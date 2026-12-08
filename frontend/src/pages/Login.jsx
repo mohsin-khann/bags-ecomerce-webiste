@@ -5,7 +5,7 @@ import { useAuth } from "../context/AuthContext";
 import { useToast } from "../context/ToastContext";
 
 export default function Login() {
- const { login } = useAuth();
+ const { login, loginFromStorage } = useAuth();
  const { showToast } = useToast();
  const navigate = useNavigate();
 
@@ -40,11 +40,33 @@ export default function Login() {
  return isValid;
  };
 
+ const DEMO_EMAIL = "mohsin@gmail.com";
+ const DEMO_PASSWORD = "mohsin@123";
+
  const handleSubmit = async (e) => {
  e.preventDefault();
  if (!validate()) return;
 
  setIsSubmitting(true);
+
+ // Demo mode — works without backend
+ if (email === DEMO_EMAIL && password === DEMO_PASSWORD) {
+ const mockUser = {
+ _id: "demo_admin_001",
+ fullName: "Mohsin Khan",
+ email: DEMO_EMAIL,
+ role: "admin",
+ profileImage: "",
+ };
+ localStorage.setItem("msac_token", "MOCK_ADMIN_TOKEN_2024");
+ localStorage.setItem("msac_user", JSON.stringify(mockUser));
+ loginFromStorage();
+ showToast("Access Authorized. Welcome back, Mohsin Khan.", "success");
+ setIsSubmitting(false);
+ navigate("/admin/dashboard");
+ return;
+ }
+
  try {
  const success = await login(email, password);
  if (success) {

@@ -15,6 +15,11 @@ export function AuthProvider({ children }) {
  if (token && storedUser) {
  setUser(storedUser);
  setIsAuthenticated(true);
+ // Skip backend verification for demo/mock sessions
+ if (token.startsWith("MOCK_")) {
+ setIsLoading(false);
+ return;
+ }
  // Verify token is still valid by fetching profile
  authService
  .getProfile()
